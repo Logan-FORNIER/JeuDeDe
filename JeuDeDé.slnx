@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="JeuDeDé/JeuDeDé.vcxproj" Id="9aa115a5-9e3d-442c-80ab-2d3c9bf01c1c" />
+</Solution>
